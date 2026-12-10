@@ -5,7 +5,7 @@ My journey to improve problem-solving skills using Dart.
 ## Progress
 
 ### Week 1 — List Mastery
-- [x] Day 1 — `map()`, `where()`, `fold()`, `reduce()`
+- [✅] Day 1 — `map()`, `where()`, `fold()`, `reduce()`
 - [ ] Day 2 — `any()`, `every()`, `firstWhere()`, `lastWhere()`
 - [ ] Day 3 — Custom sorting
 - [ ] Day 4 — Nested Lists and 2D Lists
